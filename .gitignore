@@ -1,0 +1,18 @@
+﻿# Secrets & Environment
+.env
+.venv/
+venv/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# AI / Model / Vector DB artifacts (keep heavy files out of Git)
+*.bin
+*.safetensors
+*.gguf
+chroma_db/
+faiss_index/
+data/raw/
+.ipynb_checkpoints/
